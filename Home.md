@@ -1,6 +1,6 @@
-
-***
-![](https://img.shields.io/badge/version-v0.2.5-blue) ![](https://img.shields.io/badge/platformIO%20core-6.1.5-orange) ![](https://img.shields.io/badge/Espressif%2032-5.1.1-green)<br>
+![](https://img.shields.io/badge/version-v0.2.5-blue) 
+![](https://img.shields.io/badge/platformIO%20core-6.1.5-orange) 
+![](https://img.shields.io/badge/Espressif%2032-5.1.1-green)<br>
 
 * [首頁](https://github.com/MakerbaseMoon/SpiderBot/wiki/)
 * [開發環境](https://github.com/MakerbaseMoon/SpiderBot/wiki/%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83)
