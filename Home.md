@@ -90,22 +90,3 @@ git submodule update --init --recursive
 │   platformio.ini
 └─  README.md
 ```
-
-## ESP32 Development Environments (ESP32 開發工具及環境)
-
-* Install CP210x USB to UART Bridge VCP
-  * <https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers>
-* Install Visual Studio Code
-  * <https://code.visualstudio.com/download>
-* Connect to ESP32 website
-  * <https://github.com/espressif/arduino-esp32>
-
-## project libraries (專案 libraries)
-* ESP32GithubOTA
-  * <https://github.com/Hsun1031/ESP32GithubOTA>
-* AsyncTCP-master
-  * <https://github.com/me-no-dev/AsyncTCP>
-* ESPAsyncWebServer-master
-  * <https://github.com/me-no-dev/ESPAsyncWebServer>
-* Adafruit-PWM-Servo-Driver-Library
-  * <https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library>
